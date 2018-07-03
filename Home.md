@@ -1,6 +1,6 @@
 # Advanced Pipelines POC
 ## Goals:
-1. Enable the business to decide when to go live with a feature, without having to ask for permission from the core IT or software development team. It is up to the product team to decide if it makes sense to deploy hourly, daily, or monthly.
+1. Enable the business to decide when to go live with a feature, without having to ask for permission from core IT or the software development team. It is up to the product team to decide if it makes sense to deploy hourly, daily, or monthly.
 2. Provide a CI/CD pipeline for a SOX compliant application
 3. Remove the need for manual ticketing/audit tracking/release steps.
 4. Bonus Points: First class support for cloud and CD concepts (e.g. Blue-green deployment, canary release, cluster management, etc) 
@@ -27,7 +27,20 @@
         2. Will require a lot of custom development to achieve the desired features
         3. Pipelines really feels like an after thought bolted onto the existing Jenkins CI model.
 2. Go CD
+    1. Pros: 
+        1. Pro
+    2. Cons: 
+        1. Con
 3. Spinnaker
+    1. Pros: 
+        1. Pro
+    2. Cons: 
+        1. Con
 4. Puppet Pipelines
+    1. Pros: 
+        1. Pro
+    2. Cons: 
+        1. Con
+
 
 
