@@ -28,19 +28,21 @@
         3. Pipelines really feels like an after thought bolted onto the existing Jenkins CI model.
 2. Go CD
     1. Pros: 
-        1. Pro
+        1. The "fan-out" and "fan-in" concepts appear to allow for pushing multiple deploy-able components together, as needed. This interaction can be visualized in the value stream map.
     2. Cons: 
-        1. Con
+        1. Pipeline triggers appear to be limited to automated (polling for changes in "material"), manual, and timed. It is not clear how these would fit with the need to deploy based on a business approval.
 3. Spinnaker
     1. Pros: 
-        1. Pro
+        1. Treats cloud-based CD strategies as first class citizens (cluster mgmt, blue/green, rolling blue/green, canary, etc).
+        2. Pub/sub and webhook triggers appear to support the approval scenarios.
+        3. Web UI for creating pipelines, pipelines can be manually edited as JSON.
     2. Cons: 
-        1. Con
+        1. Custom development of approval components is required (e.g. notify of need for approval and approve).
 4. Puppet Pipelines
     1. Pros: 
-        1. Pro
+        1. Built-in support for RBAC and approval/workflow steps.
     2. Cons: 
-        1. Con
+        1. The free SAAS version has limited functionality so it's difficult to determine if it fits the need.
 
 
 
