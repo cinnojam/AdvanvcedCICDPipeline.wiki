@@ -9,6 +9,9 @@
 2. The product team informs the business approver(s) that a feature is ready (notification step).
 3. Business agrees that the feature is ready (approval step).
 4. The components that support the feature are deployed to production.
+
+![Abstract Pipeline View](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipeline-abstract.PNG)
+
 ## Challenges:
 1. Auditable approvals: A SOX-compliant application requires an auditable business approval prior to moving anything to production.
     1. Role-based approvals
@@ -44,5 +47,3 @@
     2. Cons: 
         1. The free SAAS version has limited functionality so it's difficult to determine if it fits the need.
 
-
-![Abstract Pipeline View](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipeline-abstract.PNG)
