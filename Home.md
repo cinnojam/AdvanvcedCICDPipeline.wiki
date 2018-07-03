@@ -45,4 +45,4 @@
         1. The free SAAS version has limited functionality so it's difficult to determine if it fits the need.
 
 
-
+![Abstract Pipeline View](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipeline-abstract.PNG)
