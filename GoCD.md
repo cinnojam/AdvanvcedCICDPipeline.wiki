@@ -17,8 +17,8 @@
     1. https://download.gocd.org/binaries/18.6.0-6883/win/go-server-18.6.0-6883-jre-64bit-setup.exe
     2. https://download.gocd.org/binaries/18.6.0-6883/win/go-agent-18.6.0-6883-jre-64bit-setup.exe
 2. Install
-    1. go-server-18.6.0-6883-jre-64bit-setup.exe /S /D=d:\gocd\server
-    2. go-agent-18.6.0-6883-jre-64bit-setup.exe /S /SERVERURL="https://127.0.0.1:8154/go" /D=d:\gocd\agent
+    1. go-server-18.6.0-6883-jre-64bit-setup.exe /S /GO_SERVER_JAVA_HOME=<PATH_TO_JAVA_HOME> /D=d:\gocd\server
+    2. go-agent-18.6.0-6883-jre-64bit-setup.exe /S /GO_SERVER_JAVA_HOME=<PATH_TO_JAVA_HOME> /SERVERURL="https://127.0.0.1:8154/go" /D=d:\gocd\agent
 3. Add plugins: place plugin jars in the "<server installation directory>/plugins/external"
     1. https://github.com/ruckc/gocd-maven-plugin/releases/download/0.1.1/gocd-maven-
     2. https://github.com/manojlds/gocd-docker/releases/download/0.1.27/docker-task-assembly-0.1.27.jar
