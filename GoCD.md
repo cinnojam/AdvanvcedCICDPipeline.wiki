@@ -1,10 +1,27 @@
 # GoCD Installation and Configuration Notes
-## Install
+## Install, Docker
 ### Server
 * See full [GoCD server running on docker](https://hub.docker.com/r/gocd/gocd-server/) instructions
 1. docker pull gocd/gocd-server:v18.6.0
 2. docker run -d -p8153:8153 -p8154:8154 gocd/gocd-server:v18.6.0
+    1. -e GOCD_PLUGIN_INSTALL_mvn-plugin=https://github.com/ruckc/gocd-maven-plugin/releases/download/0.1.1/gocd-maven-
+    2. -e GOCD_PLUGIN_INSTALL_dkr-plugin=https://github.com/manojlds/gocd-docker/releases/download/0.1.27/docker-task-assembly-0.1.27.jar
 ### Agent
 * See full [GoCD agent running on docker](https://hub.docker.com/r/gocd/gocd-agent-alpine-3.5/) instructions
 1. docker pull gocd/gocd-agent-alpine-3.5:v18.6.0
 2. docker run -d -e GO_SERVER_URL=https://localhost:8154/go gocd/gocd-agent-alpine-3.5:v18.6.0
+## Install, windows
+* See full [GoCD windows server install instructions (https://docs.gocd.org/current/installation/install/server/windows.html)
+* See full [GoCD windows agent install instructions (https://docs.gocd.org/current/installation/install/agent/windows.html)
+1. Download
+    1. https://download.gocd.org/binaries/18.6.0-6883/win/go-server-18.6.0-6883-jre-64bit-setup.exe
+    2. https://download.gocd.org/binaries/18.6.0-6883/win/go-agent-18.6.0-6883-jre-64bit-setup.exe
+2. Install
+    1. go-server-18.6.0-6883-jre-64bit-setup.exe /S /D=d:\gocd\server
+    2. go-agent-18.6.0-6883-jre-64bit-setup.exe /S /SERVERURL="https://127.0.0.1:8154/go" /D=d:\gocd\agent
+3. Add plugins: place plugin jars in the "<server installation directory>/plugins/external"
+    1. https://github.com/ruckc/gocd-maven-plugin/releases/download/0.1.1/gocd-maven-
+    2. https://github.com/manojlds/gocd-docker/releases/download/0.1.27/docker-task-assembly-0.1.27.jar
+4. Start/Stop
+    1. start-server.bat / stop-server.bat
+    2. start-agent.bat / stop-agent.bat
