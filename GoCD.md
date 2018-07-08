@@ -11,8 +11,8 @@
 1. docker pull gocd/gocd-agent-alpine-3.5:v18.6.0
 2. docker run -d -e GO_SERVER_URL=https://localhost:8154/go gocd/gocd-agent-alpine-3.5:v18.6.0
 ## Install, windows
-* See full [GoCD windows server install instructions (https://docs.gocd.org/current/installation/install/server/windows.html)
-* See full [GoCD windows agent install instructions (https://docs.gocd.org/current/installation/install/agent/windows.html)
+* See full [GoCD windows server install instructions] (https://docs.gocd.org/current/installation/install/server/windows.html)
+* See full [GoCD windows agent install instructions] (https://docs.gocd.org/current/installation/install/agent/windows.html)
 1. Download
     1. https://download.gocd.org/binaries/18.6.0-6883/win/go-server-18.6.0-6883-jre-64bit-setup.exe
     2. https://download.gocd.org/binaries/18.6.0-6883/win/go-agent-18.6.0-6883-jre-64bit-setup.exe
