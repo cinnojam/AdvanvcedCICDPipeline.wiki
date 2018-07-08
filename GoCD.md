@@ -24,5 +24,6 @@
     2. https://github.com/manojlds/gocd-docker/releases/download/0.1.27/docker-task-assembly-0.1.27.jar
 4. Start/Stop
     1. Windows: start / stop the "Go Agent" and "Go Server" services
+* OR
     2. start-server.bat / stop-server.bat
     3. start-agent.bat / stop-agent.bat
