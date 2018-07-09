@@ -23,6 +23,13 @@
     3. One approval for many components. e.g. Everything in the user acceptance testing environment is "approved" based on 1 business approval
 2. Auditable pipeline changes: Since approvals are role-based and managed by the pipeline, the audit group will need to see what rules were in place for a given production release and any rule changes that may occur over time.
 3. Moving the latest "good" version of each component based on one timed/approval event.
+
+## TODO
+1. Stakeholders
+2. Benefits
+3. Current Solutions
+4. Tools
+ 
 ## Tool Contenders
 1. Jenkins Pipelines
     1. Pros: 
