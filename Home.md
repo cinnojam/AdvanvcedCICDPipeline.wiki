@@ -11,6 +11,8 @@
 4. The components that support the feature are deployed to production.
 
 ![Abstract Pipeline View](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipeline-abstract.PNG)
+![POC Pipeline View](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipeline-poc.PNG)
+
 
 ## Challenges:
 1. Auditable approvals: A SOX-compliant application requires an auditable business approval prior to moving anything to production.
