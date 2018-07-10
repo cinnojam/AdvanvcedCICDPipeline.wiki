@@ -27,7 +27,10 @@
     * OR
     2. start-server.bat / stop-server.bat
     3. start-agent.bat / stop-agent.bat
-5. Programmatic trigger of a manual step
+## Tips & Tricks
+1. Fan-in: create 1 pipeline with multiple "pipeline" materials
+2. Fan-out: create multiple pipelines with the same pipeline material
+3. Programmatic trigger of a manual step
     1. Template: curl --data "" https://<user>:<password>@<GoCD Host>:<GO CD Port>/go/run/<pipeline name>/<pipeline instance>/<stage name>
     2. IT  Approval Stage: curl --data "" https://localhost:8154/go/run/PortfolioManagement-test/18/ProjectTeamRequest4Approval -k -H "Confirm: true"
     3. Biz Approval Stage: curl --data "" https://localhost:8154/go/run/PortfolioManagement-test/18/BusinessApproval -k -H "Confirm: true"
