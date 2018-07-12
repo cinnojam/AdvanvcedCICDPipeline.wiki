@@ -1,3 +1,8 @@
+# GoCD POC Implementation
+## Pipelines
+![GoCD Pipeline Visual](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipeline-poc-gocd.PNG)
+## Pipeline Stage Details
+![GoCD Stage Details Grid](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipeline-poc-gocd_stages.PNG)
 # GoCD Installation and Configuration Notes
 ## Install, Docker
 ### Server
