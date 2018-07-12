@@ -45,7 +45,7 @@
         1. The "fan-out" and "fan-in" concepts appear to allow for pushing multiple deploy-able components together, as needed. This interaction can be visualized in the value stream map.
     2. Cons: 
         1. Pipeline triggers appear to be limited to automated (polling for changes in "material"), manual, and timed. It is not clear how these would fit with the need to deploy based on a business approval.
-3. Spinnaker
+3. [Spinnaker](./Spinnaker)
     1. Pros: 
         1. Treats cloud-based CD strategies as first class citizens (cluster mgmt, blue/green, rolling blue/green, canary, etc).
         2. Pub/sub and webhook triggers appear to support the approval scenarios.
