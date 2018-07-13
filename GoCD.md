@@ -41,8 +41,12 @@
     3. Biz Approval Stage: curl --data "" https://localhost:8154/go/run/PortfolioManagement-test/18/BusinessApproval -k -H "Confirm: true"
 ## Results
 1. Audit Trail: Trace the origin of an item deployed to production
+![](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/gocd_audittrail_assetorigin.PNG)
 2. Audit Trail: who approved a stage
 ![](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/gocd_audittrail_businessapproval.PNG)
 3. Audit Trail: what, if any, changes were made to a pipeline
+![](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/gocd_audittrail_pipelinechanges-1.PNG)
+![](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/gocd_audittrail_pipelinechanges-2.PNG)
 4. Notifications
+![](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/gocd_notification.PNG)
 5. Approvals
