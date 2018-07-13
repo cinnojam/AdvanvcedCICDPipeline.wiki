@@ -58,6 +58,6 @@
     2. Developers - Cant create/updates pipelines
 ![](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/gocd_security_developers.PNG)
     3. Business - Can only see "production" pipeline, can approve the "Business Approval" stage
-![](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/gocd_audittrail_businessapproval.PNG)
+![](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/gocd_security_business.PNG)
     4. Auditors - Read only access to all pipelines
 ![](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/gocd_security_auditors.PNG)
