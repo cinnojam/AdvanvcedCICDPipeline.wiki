@@ -52,3 +52,12 @@
 5. Approvals: One approval for many deployable components
 ![GoCD Pipeline Visual](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipeline-poc-gocd.PNG)
 6. Approvals: Business friendly interface for notification and approval
+7. Security: Role based access to view, trigger, and change pipelines
+    1. Admins - all access
+![](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/gocd_security_admins.PNG)
+    2. Developers - Cant create/updates pipelines
+![](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/gocd_security_developers.PNG)
+    3. Business - Can only see "production" pipeline, can approve the "Business Approval" stage
+![](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/gocd_audittrail_businessapproval.PNG)
+    4. Auditors - Read only access to all pipelines
+![](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/gocd_security_auditors.PNG)
