@@ -42,6 +42,7 @@
 ## Results
 1. Audit Trail: Trace the origin of an item deployed to production
 2. Audit Trail: who approved a stage
+![](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/gocd_audittrail_businessapproval.PNG)
 3. Audit Trail: what, if any, changes were made to a pipeline
 4. Notifications
 5. Approvals
