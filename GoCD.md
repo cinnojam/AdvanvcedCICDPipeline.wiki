@@ -39,3 +39,9 @@
     1. Template: curl --data "" https://user:password@Go_CD_Host:GO_CD_Port/go/run/pipeline_name/pipeline_instance/stage_name
     2. IT  Approval Stage: curl --data "" https://localhost:8154/go/run/PortfolioManagement-test/18/ProjectTeamRequest4Approval -k -H "Confirm: true"
     3. Biz Approval Stage: curl --data "" https://localhost:8154/go/run/PortfolioManagement-test/18/BusinessApproval -k -H "Confirm: true"
+## Results
+1. Audit Trail: Trace the origin of an item deployed to production
+2. Audit Trail: who approved a stage
+3. Audit Trail: what, if any, changes were made to a pipeline
+4. Notifications
+5. Approvals
