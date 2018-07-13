@@ -49,4 +49,6 @@
 ![](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/gocd_audittrail_pipelinechanges-2.PNG)
 4. Notifications
 ![](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/gocd_notification.PNG)
-5. Approvals
+5. Approvals: One approval for many deployable components
+![GoCD Pipeline Visual](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipeline-poc-gocd.PNG)
+6. Approvals: Business friendly interface for notification and approval
