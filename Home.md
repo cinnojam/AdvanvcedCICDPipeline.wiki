@@ -10,11 +10,11 @@
 3. Business agrees that the feature is ready (approval step).
 4. The components that support the feature are deployed to production.
 
+### Abstract View of the CI/CD/CD Pipeline
 ![Abstract Pipeline View](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipeline-abstract.PNG)
-* Abstract View of the CI/CD/CD Pipeline
 
+### POC CI/CD/CD Pipeline
 ![POC Pipeline View](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipeline-poc.PNG)
-* POC CI/CD/CD Pipeline
 
 ## Challenges:
 1. Auditable approvals: A SOX-compliant application requires an auditable business approval prior to moving anything to production.
