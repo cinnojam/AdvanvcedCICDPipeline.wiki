@@ -40,7 +40,7 @@
         1. Weak support for manual approval steps
         2. Will require a lot of custom development to achieve the desired features
         3. Pipelines really feels like an after thought bolted onto the existing Jenkins CI model.
-2. [GoCD](./GoCD)
+2. GoCD | [GoCD Installation](./GoCD-Installation) | [GoCD POC Results](./GoCD-Results)
     1. Pros: 
         1. The "fan-out" and "fan-in" concepts appear to allow for pushing multiple deploy-able components together, as needed. This interaction can be visualized in the value stream map.
     2. Cons: 
