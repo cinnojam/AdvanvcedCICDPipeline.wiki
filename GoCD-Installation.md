@@ -2,6 +2,7 @@
 ## Install, Docker
 ### Server
 * See full [GoCD server running on docker](https://hub.docker.com/r/gocd/gocd-server/) instructions
+* The docker image has no build tools and i didnt feel like spending time making the image i need, so i went with the windows installation.
 1. docker pull gocd/gocd-server:v18.6.0
 2. docker run -d -p8153:8153 -p8154:8154 gocd/gocd-server:v18.6.0
     1. -e GOCD_PLUGIN_INSTALL_mvn-plugin=https://github.com/ruckc/gocd-maven-plugin/releases/download/0.1.1/gocd-maven-
