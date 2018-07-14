@@ -11,7 +11,6 @@
     1. Pipeline to pipeline dependencies are not visualized. Tracing a production pipeline to source requires a user to trace the dependencies to the source.
     2. Jenkins provides SCM revision and code change information for pipelines triggered from source.
     3. Jenkins provides pipeline instance information for build triggered from other pipelines.
-![](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/jenkins_audittrail_assetorigin.PNG)
 2. Audit Trail: who approved a stage
     1. Nothing out of the box
     2. Requires custom development
@@ -21,6 +20,8 @@
 4. Notifications
 5. Approvals: One approval for many deployable components
 ![Jenkins Pipeline Visual](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipeline-poc-jenkins.PNG)
+    1. fan-in is supported through multiple job triggers
+    2. fan-in is not visualized very well, thus the above diagram
 6. Approvals: Business friendly interface for notification and approval
 7. Security: Role based access to view, trigger, and change pipelines
     1. Admins - all access
