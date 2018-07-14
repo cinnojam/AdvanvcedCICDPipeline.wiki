@@ -17,6 +17,7 @@
 4. Notifications
 ![](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/gocd_notification.PNG)
 5. Approvals: One approval for many deployable components
+![](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/gocd_approval.PNG)
 ![GoCD Pipeline Visual](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipeline-poc-gocd.PNG)
 6. Approvals: Business friendly interface for notification and approval
 7. Security: Role based access to view, trigger, and change pipelines
