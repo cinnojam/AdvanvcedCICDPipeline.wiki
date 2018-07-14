@@ -31,7 +31,7 @@
 4. Tools
  
 ## Tool Contenders
-1. Jenkins Pipelines
+1. Jenkins Pipelines | [Jenkins Installation](./Jenkins-Installation) | [Jenkins POC Results](./Jenkins-Results)
     1. Pros: 
         1. Great for moving one component from SCM through deployment with automated tests at each step along the way.
         2. Popular OSS tool with a large, active community.
