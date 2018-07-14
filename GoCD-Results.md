@@ -2,7 +2,7 @@
 ## Pipelines
 ### One Instance
 ![GoCD Pipeline Visual](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipeline-poc-gocd.PNG)
-### All Instances
+### Pipelines: History
 ![GoCD Pipeline Visual](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipeline-poc-gocd-all.PNG)
 ## Pipeline Stage Details
 ![GoCD Stage Details Grid](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipeline-poc-gocd_stages.PNG)
