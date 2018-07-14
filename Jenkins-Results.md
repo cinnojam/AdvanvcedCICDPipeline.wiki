@@ -3,7 +3,6 @@
 ![Jenkins Pipeline Visual](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipeline-poc-jenkins.PNG)
 ## Pipelines: History
 ![Jenkins Pipeline Visual](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipeline-poc-jenkins-all.PNG)
-jenkins_stages.PNG)
 ## Jenkins POC Results
 1. Audit Trail: Trace the origin of an item deployed to production
     1. Pipeline to pipeline dependencies are not visualized. Tracing a production pipeline to source requires a user to trace the dependencies to the source.
