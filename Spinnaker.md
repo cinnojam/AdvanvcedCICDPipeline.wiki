@@ -1,1 +1,0 @@
-# Spinnaker POC Implementation
