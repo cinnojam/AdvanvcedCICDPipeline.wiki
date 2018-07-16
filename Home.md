@@ -20,9 +20,22 @@
 1. Auditable approvals: A SOX-compliant application requires an auditable business approval prior to moving anything to production.
     1. Role-based approvals
     2. Audit trail of who approved and when
-    3. One approval for many components. e.g. Everything in the user acceptance testing environment is "approved" based on 1 business approval
-2. Auditable pipeline changes: Since approvals are role-based and managed by the pipeline, the audit group will need to see what rules were in place for a given production release and any rule changes that may occur over time.
-3. Moving the latest "good" version of each component based on one timed/approval event.
+    3. One approval for many components. e.g. Everything in the user acceptance testing environment is "approved" based on 2 business approval
+3. Auditable pipeline changes: Since approvals are role-based and managed by the pipeline, the audit group will need to see what rules were in place for a given production release and any rule changes that may occur over time.
+4. Moving the latest "good" version of each component based on one timed/approval event.
+
+## Proof Points
+1. Audit Trail: Trace the origin of an item deployed to production
+2. Audit Trail: who approved a stage and when
+3. Audit Trail: what, if any, changes were made to a pipeline and when
+4. Notifications: Support notification through email, message, custom application, and 3rd party applications 
+5. Approvals: One approval for many deployable components
+6. Approvals: Business friendly interface for notification and approval
+7. Security: Role based access to view, trigger, and change pipelines
+    1. Admins - all access
+    2. Developers - Cant create/updates pipelines
+    3. Business - Can only see "production" pipeline, can approve the "Business Approval" stage
+    4. Auditors - Read only access to all pipelines
 
 ## TODO
 1. Stakeholders
