@@ -16,14 +16,6 @@
 ### POC CI/CD/CD Pipeline
 ![POC Pipeline View](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipeline-poc.PNG)
 
-## Challenges:
-1. Auditable approvals: A SOX-compliant application requires an auditable business approval prior to moving anything to production.
-    1. Role-based approvals
-    2. Audit trail of who approved and when
-    3. One approval for many components. e.g. Everything in the user acceptance testing environment is "approved" based on 2 business approval
-3. Auditable pipeline changes: Since approvals are role-based and managed by the pipeline, the audit group will need to see what rules were in place for a given production release and any rule changes that may occur over time.
-4. Moving the latest "good" version of each component based on one timed/approval event.
-
 ## Business Case
 1. Key Partners
 2. Key Activities
@@ -34,6 +26,8 @@
         2. Maintain stability while introducing change
     2. Increased automation frees people for more innovation work
         1. Increases team’s productivity; creates capacity
+            1. Industry average: 10% of a team's time
+            2. Our current team: 1 full time devops person, 2-5 days/month other team members time.
     3. Tighter alignment with the business
         1. Ability to deliver business value sooner and more frequently
         2. Ability to release on demand
@@ -43,6 +37,14 @@
 7. Customer Segments
 8. Cost Structure
 9. Revenue Streams
+
+## Challenges:
+1. Auditable approvals: A SOX-compliant application requires an auditable business approval prior to moving anything to production.
+    1. Role-based approvals
+    2. Audit trail of who approved and when
+    3. One approval for many components. e.g. Everything in the user acceptance testing environment is "approved" based on 2 business approval
+3. Auditable pipeline changes: Since approvals are role-based and managed by the pipeline, the audit group will need to see what rules were in place for a given production release and any rule changes that may occur over time.
+4. Moving the latest "good" version of each component based on one timed/approval event.
 
 ## Proof Points
 1. Audit Trail: Trace the origin of an item deployed to production
