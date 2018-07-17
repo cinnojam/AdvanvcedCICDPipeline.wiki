@@ -58,12 +58,6 @@
     2. Developers - Cant create/updates pipelines
     3. Business - Can only see "production" pipeline, can approve the "Business Approval" stage
     4. Auditors - Read only access to all pipelines
-
-## TODO
-1. Stakeholders
-2. Benefits
-3. Current Solutions
-4. Tools
  
 ## Tool Contenders
 1. Jenkins Pipelines | [Jenkins Installation](./Jenkins-Installation) | [Jenkins POC Results](./Jenkins-Results)
