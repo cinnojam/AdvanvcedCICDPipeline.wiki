@@ -24,6 +24,26 @@
 3. Auditable pipeline changes: Since approvals are role-based and managed by the pipeline, the audit group will need to see what rules were in place for a given production release and any rule changes that may occur over time.
 4. Moving the latest "good" version of each component based on one timed/approval event.
 
+## Business Case
+1. Key Partners
+2. Key Activities
+3. Key Resources
+4. Value Proposition
+    1. Increase quality & security, Reduce risk
+        1. Reduce manual intervention and human mistakes
+        2. Maintain stability while introducing change
+    2. Increased automation frees people for more innovation work
+        1. Increases team’s productivity; creates capacity
+    3. Tighter alignment with the business
+        1. Ability to deliver business value sooner and more frequently
+        2. Ability to release on demand
+    4. Supports agile practices and enables further maturation of Lean-Agile efforts
+5. Customer Relationships
+6. Channels
+7. Customer Segments
+8. Cost Structure
+9. Revenue Streams
+
 ## Proof Points
 1. Audit Trail: Trace the origin of an item deployed to production
 2. Audit Trail: who approved a stage and when
