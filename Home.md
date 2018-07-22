@@ -4,6 +4,7 @@
 2. Provide a CI/CD pipeline for a SOX compliant application
 3. Remove the need for manual ticketing/audit tracking/release steps.
 4. Bonus Points: First class support for cloud and CD concepts (e.g. Blue-green deployment, canary release, cluster management, etc) 
+
 ## Pipeline steps
 1. The product team delivers several separately deploy-able components in support of a feature (CI/CD steps through user acceptance testing environments).
 2. The product team informs the business approver(s) that a feature is ready (notification step).
@@ -87,3 +88,7 @@
     2. Cons: 
         1. The free SAAS version has limited functionality so it's difficult to determine if it fits the need.
 
+## Current State
+![current state](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipelines/current-state.PNG)
+## Target State
+![target state](https://github.com/cinnojam/AdvanvcedCICDPipeline/blob/master/docs/pipelines/target-state.PNG)
